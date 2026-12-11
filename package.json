@@ -37,7 +37,7 @@
   "dependencies": {
     "browserify-zlib": "0.2.0",
     "crypto-browserify": "3.12.1",
-    "mongodb": "7.1.1",
+    "mongodb": "7.9.0",
     "util": "0.12.5"
   },
   "devDependencies": {
